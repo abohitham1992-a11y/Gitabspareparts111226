@@ -1,0 +1,13 @@
+{
+  "projectId": "73537070",
+  "functions": {
+    "ai-chat": {
+      "hasChanged": false,
+      "hash": "c03b5160bbb22e64c47d75dd4c93ec35da39cc975ab3548fd9d0d9e264d3c310"
+    },
+    "sap-integration": {
+      "hasChanged": false,
+      "hash": "942f215912c63e9bf4596b2d317e24d654e459936ce5d061a0f74cf0f4670abe"
+    }
+  }
+}

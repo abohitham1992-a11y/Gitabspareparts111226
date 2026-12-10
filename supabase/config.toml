@@ -1,0 +1,7 @@
+[functions.sap-integration]
+verify_jwt = false
+entrypoint = "./functions/sap-integration/index.ts"
+
+[functions.ai-chat]
+verify_jwt = false
+entrypoint = "./functions/ai-chat/index.ts"
